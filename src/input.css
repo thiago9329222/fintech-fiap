@@ -1,0 +1,4 @@
+/* Arquivo de entrada para gerar css/tailwind.css com Tailwind CSS 3.4.19. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

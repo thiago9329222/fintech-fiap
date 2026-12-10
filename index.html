@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Painel do projeto Fintech: acompanhamento de saldos, receitas, despesas e movimentações por categoria.">
+  <title>Visão geral | Fintech</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen antialiased">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="app-shell lg:grid">
+    <aside class="sidebar flex flex-col p-5 lg:p-7">
+      <a href="#inicio" class="brand flex items-center gap-3" aria-label="Fintech, início">
+        <img src="assets/favicon.svg" width="40" height="40" alt="">
+        <span class="text-2xl font-bold tracking-tight">Fintech<span class="brand-dot">.</span></span>
+      </a>
+      <p class="sidebar-caption hidden lg:block">SEU DINHEIRO, MAIS CLARO</p>
+      <nav aria-label="Navegação principal" class="main-nav flex flex-wrap gap-2 lg:flex-col">
+        <a href="#inicio" class="nav-link nav-current flex items-center gap-3" aria-current="page"><span aria-hidden="true">▦</span> Visão geral</a>
+        <a href="#movimentacoes" class="nav-link flex items-center gap-3"><span aria-hidden="true">↔</span> Movimentações</a>
+        <a href="#categorias" class="nav-link flex items-center gap-3"><span aria-hidden="true">◫</span> Categorias</a>
+        <a href="#contas" class="nav-link flex items-center gap-3"><span aria-hidden="true">▤</span> Contas bancárias</a>
+      </nav>
+      <div class="sidebar-note hidden lg:block">
+        <span class="note-symbol" aria-hidden="true">↗</span>
+        <p class="font-semibold">Uma visão completa.</p>
+        <p class="mt-2 text-sm">Acompanhe suas contas e entenda para onde seu dinheiro vai.</p>
+      </div>
+      <div class="sidebar-footer hidden lg:block">Projeto acadêmico · FIAP</div>
+    </aside>
+
+    <div class="min-w-0">
+      <header class="topbar flex flex-wrap items-center justify-between gap-4 px-5 py-4 sm:px-8 lg:px-10">
+        <p class="text-sm">Controle financeiro automatizado</p>
+        <div class="flex items-center gap-3"><span class="demo-badge">Demonstração</span><span class="avatar flex items-center justify-center font-semibold" aria-label="Perfil de exemplo">U</span></div>
+      </header>
+
+      <main id="conteudo" class="main-content px-5 py-7 sm:px-8 lg:px-10 lg:py-9" tabindex="-1">
+        <section id="inicio" aria-labelledby="titulo-pagina">
+          <div class="flex flex-wrap items-end justify-between gap-4">
+            <div><p class="eyebrow">VISÃO GERAL</p><h1 id="titulo-pagina" class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Seu mês em equilíbrio.</h1><p class="muted mt-3 text-sm sm:text-base">Olá! Veja o resumo das suas finanças em um só lugar.</p></div>
+            <p class="period flex items-center gap-2 text-sm font-semibold"><span aria-hidden="true">▦</span> <time datetime="2026-12">Dezembro de 2026</time></p>
+          </div>
+
+          <!-- As classes de grid do Tailwind adaptam os cartões de 1 para 2 e 4 colunas. -->
+          <div class="mt-7 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+            <article class="summary-card balance-card rounded-2xl p-5">
+              <div class="flex items-center justify-between gap-3"><h2 class="text-sm font-medium">Saldo atual</h2><span class="card-icon" aria-hidden="true">▤</span></div>
+              <p class="amount mt-5 text-3xl font-bold">R$ 4.935,24</p><p class="card-caption mt-3 text-xs">Total consolidado das contas</p>
+            </article>
+            <article class="summary-card rounded-2xl p-5">
+              <div class="flex items-center justify-between gap-3"><h2 class="muted text-sm font-medium">Receitas</h2><span class="card-icon income-icon" aria-hidden="true">↙</span></div>
+              <p class="amount mt-5 text-3xl font-bold">R$ 5.542,00</p><p class="muted mt-3 text-xs">Entradas no mês</p>
+            </article>
+            <article class="summary-card rounded-2xl p-5">
+              <div class="flex items-center justify-between gap-3"><h2 class="muted text-sm font-medium">Despesas</h2><span class="card-icon expense-icon" aria-hidden="true">↗</span></div>
+              <p class="amount mt-5 text-3xl font-bold">R$ 606,76</p><p class="muted mt-3 text-xs">Saídas no mês</p>
+            </article>
+            <article class="summary-card rounded-2xl p-5">
+              <div class="flex items-center justify-between gap-3"><h2 class="muted text-sm font-medium">Cartão de crédito</h2><span class="card-icon credit-icon" aria-hidden="true">▭</span></div>
+              <p class="amount mt-5 text-3xl font-bold">R$ 0,00</p><p class="muted mt-3 text-xs">Sem lançamentos neste exemplo</p>
+            </article>
+          </div>
+        </section>
+
+        <div class="mt-6 grid gap-6 xl:grid-cols-3">
+          <section id="movimentacoes" class="panel min-w-0 rounded-2xl xl:col-span-2" aria-labelledby="titulo-movimentacoes">
+            <div class="panel-heading flex flex-wrap items-center justify-between gap-3 p-5 sm:p-6"><div><p class="eyebrow">SEU EXTRATO</p><h2 id="titulo-movimentacoes" class="mt-2 text-xl font-bold">Movimentações do mês</h2></div><span class="subtle-badge">4 transações</span></div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-sm">
+                <caption class="sr-only">Movimentações de 1 a 31 de dezembro de 2026. Valores fictícios em reais.</caption>
+                <thead><tr><th scope="col">Transação</th><th scope="col">Conta</th><th scope="col" class="text-right">Valor</th></tr></thead>
+                <tbody>
+                  <tr><td><div class="flex items-center gap-3"><span class="transaction-icon income-icon" aria-hidden="true">↓</span><div><span class="transaction-title">Recebimento de proventos</span><span class="transaction-meta"><time datetime="2026-12-05">05 dez.</time> · Receitas</span></div></div></td><td><span class="bank-tag">BB</span></td><td class="positive text-right font-semibold whitespace-nowrap">+ R$ 5.453,00</td></tr>
+                  <tr><td><div class="flex items-center gap-3"><span class="transaction-icon food-icon" aria-hidden="true">◒</span><div><span class="transaction-title">Supermercado Super Dia</span><span class="transaction-meta"><time datetime="2026-12-06">06 dez.</time> · Alimentação</span></div></div></td><td><span class="bank-tag">BB</span></td><td class="text-right font-semibold whitespace-nowrap">− R$ 503,78</td></tr>
+                  <tr><td><div class="flex items-center gap-3"><span class="transaction-icon health-icon" aria-hidden="true">+</span><div><span class="transaction-title">Farmácia Mônica</span><span class="transaction-meta"><time datetime="2026-12-07">07 dez.</time> · Saúde</span></div></div></td><td><span class="bank-tag">BB</span></td><td class="text-right font-semibold whitespace-nowrap">− R$ 102,98</td></tr>
+                  <tr><td><div class="flex items-center gap-3"><span class="transaction-icon income-icon" aria-hidden="true">↓</span><div><span class="transaction-title">Dividendos de PETR4</span><span class="transaction-meta"><time datetime="2026-12-08">08 dez.</time> · Receitas</span></div></div></td><td><span class="bank-tag">Inter</span></td><td class="positive text-right font-semibold whitespace-nowrap">+ R$ 89,00</td></tr>
+                </tbody>
+                <tfoot><tr><th colspan="2" scope="row">Saldo do período</th><td class="text-right font-bold whitespace-nowrap">R$ 4.935,24</td></tr></tfoot>
+              </table>
+            </div>
+            <p class="muted px-5 py-4 text-xs">Período: 01/12/2026 a 31/12/2026 · Saldo inicial: R$ 0,00</p>
+          </section>
+
+          <section id="categorias" class="panel rounded-2xl p-5 sm:p-6" aria-labelledby="titulo-categorias">
+            <p class="eyebrow">PARA ONDE FOI</p><h2 id="titulo-categorias" class="mt-2 text-xl font-bold">Despesas por categoria</h2><p class="muted mt-2 text-sm">Distribuição das saídas do mês</p>
+            <!-- O gráfico é decorativo: os mesmos dados estão descritos na legenda. -->
+            <div class="donut mx-auto my-6 flex items-center justify-center" aria-hidden="true"><div class="donut-center flex flex-col items-center justify-center"><span class="muted text-xs">Total de despesas</span><span class="mt-2 text-xl font-bold">R$ 606,76</span></div></div>
+            <ul class="space-y-4 text-sm">
+              <li><div class="flex justify-between gap-3"><span class="flex items-center gap-2"><span class="legend-dot food-dot" aria-hidden="true"></span>Alimentação</span><span class="font-semibold">83,03%</span></div><p class="muted mt-1 pl-4 text-xs">R$ 503,78</p></li>
+              <li><div class="flex justify-between gap-3"><span class="flex items-center gap-2"><span class="legend-dot health-dot" aria-hidden="true"></span>Saúde</span><span class="font-semibold">16,97%</span></div><p class="muted mt-1 pl-4 text-xs">R$ 102,98</p></li>
+            </ul>
+            <p class="category-note muted mt-5 pt-4 text-xs">Casa, comunicação, transporte, educação, lazer e outros: sem despesas no período.</p>
+          </section>
+        </div>
+
+        <section id="contas" class="panel mt-6 rounded-2xl p-5 sm:p-6" aria-labelledby="titulo-contas">
+          <div class="flex flex-wrap items-center justify-between gap-3"><div><p class="eyebrow">TUDO EM UM LUGAR</p><h2 id="titulo-contas" class="mt-2 text-xl font-bold">Suas contas bancárias</h2></div><span class="subtle-badge">2 contas no exemplo</span></div>
+          <div class="mt-5 grid gap-4 md:grid-cols-2">
+            <article class="account-card flex flex-wrap items-center justify-between gap-3 rounded-xl p-4"><div class="flex items-center gap-3"><span class="bank-logo bb-logo" aria-hidden="true">BB</span><div><h3 class="text-sm font-semibold">Banco do Brasil</h3><p class="muted mt-1 text-xs">Conta corrente</p></div></div><div class="text-right"><p class="text-sm font-bold whitespace-nowrap">R$ 4.846,24</p><p class="muted mt-1 text-xs">Saldo disponível</p></div></article>
+            <article class="account-card flex flex-wrap items-center justify-between gap-3 rounded-xl p-4"><div class="flex items-center gap-3"><span class="bank-logo inter-logo" aria-hidden="true">in</span><div><h3 class="text-sm font-semibold">Banco Inter</h3><p class="muted mt-1 text-xs">Conta corrente</p></div></div><div class="text-right"><p class="text-sm font-bold whitespace-nowrap">R$ 89,00</p><p class="muted mt-1 text-xs">Saldo disponível</p></div></article>
+          </div>
+          <details class="connection-details rounded-xl"><summary class="font-semibold text-sm">Sobre a conexão de contas <span aria-hidden="true">+</span></summary><p class="muted px-4 pb-4 text-sm">A proposta do Fintech é reunir contas bancárias e organizar movimentações automaticamente. Esta tela é um protótipo visual com dados fictícios; a integração bancária será uma etapa futura.</p></details>
+        </section>
+        <footer class="page-footer mt-7 flex flex-wrap justify-between gap-2 text-xs"><p>Fintech · Controle financeiro automatizado</p><p>Protótipo acadêmico · Dados fictícios</p></footer>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
